@@ -1,5 +1,10 @@
 Revision history for SPVM::IO::Socket::SSL
 
+0.030 2026-12-03
+  [Requirement Changes]
+    - Require SPVM::IO 0.265.
+  [Internal Changes]
+    - Use Go::OS::Poll instead of Go->gosched_xxx.
 0.029 2026-12-01
   [Test Improvement]
     - Use Go::Context::Error instead of Go::Error::IOTimeout.
