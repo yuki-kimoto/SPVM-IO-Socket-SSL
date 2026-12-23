@@ -665,19 +665,11 @@ class IO::Socket::SSL extends IO::Socket::IP {
     die "This method is not allowed in IO::Socket::SSL.";
   }
   
-  method send : int ($context : Go::Context, $buffer : string, $flags : int = 0, $length : int = -1, $offset : int = 0) {
-    die "This method is not allowed in IO::Socket::SSL.";
-  }
-  
-  method sendto : int ($context : Go::Context, $buffer : string, $flags : int, $to : Sys::Socket::Sockaddr, $length : int = -1, $offset : int = 0) {
+  method send : int ($context : Go::Context, $buffer : string, $flags : int = 0, $to : Sys::Socket::Sockaddr = undef, $length : int = -1, $offset : int = 0) {
     die "This method is not allowed in IO::Socket::SSL.";
   }
   
   method recv : Sys::Socket::Sockaddr ($context : Go::Context, $buffer : mutable string, $length : int = -1, $flags : int = 0, $offset : int = 0) {
-    die "This method is not allowed in IO::Socket::SSL.";
-  }
-  
-  method recvfrom : int ($context : Go::Context, $buffer : mutable string, $length : int, $flags : int, $from_ref : Sys::Socket::Sockaddr[], $offset : int = 0) {
     die "This method is not allowed in IO::Socket::SSL.";
   }
   
