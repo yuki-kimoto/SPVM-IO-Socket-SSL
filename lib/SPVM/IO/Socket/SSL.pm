@@ -1,6 +1,6 @@
 package SPVM::IO::Socket::SSL;
 
-our $VERSION = "0.032";
+our $VERSION = "0.033";
 
 1;
 
