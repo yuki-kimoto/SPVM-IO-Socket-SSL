@@ -546,7 +546,7 @@ Server:
     eval { $ca = Net::SSLeay::PEM->read_bio_X509($bio); }
     
     if ($@) {
-      if (eval_error_id isa_error Net::SSLeay::Error::PEM_R_NO_START_LINE) {
+      if ($@ isa Net::SSLeay::Error::PEM_R_NO_START_LINE) {
         last;
       }
       else {
